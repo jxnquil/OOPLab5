@@ -1,0 +1,6 @@
+﻿  Proga5.cpp
+D:\Учёба\Лабораторные работы\ООП\Proga5\include\entities\Playlist.h(28,52): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "Proga5.cpp")
+  
+D:\Учёба\Лабораторные работы\ООП\Proga5\Proga5.cpp(17,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Proga5.vcxproj -> D:\Учёба\Лабораторные работы\ООП\Proga5\x64\Debug\Proga5.exe
